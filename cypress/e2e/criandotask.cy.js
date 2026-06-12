@@ -10,12 +10,12 @@ describe('Mantis Bug Report Automation', () => {
   it('Performs login and bug report', () => {
     cy.visit(`${baseUrl}/login_page.php`);
 
-    cy.get('#username').type('Bruno_Souza');
+    cy.get('#username').type(Cypress.env('CYPRESS_USERNAME'));
     cy.get('.width-40').click();
 
     cy.url({ timeout: 10000 }).should('include', '/login_password_page.php');
 
-    cy.get('#password').type('mantis2024');
+    cy.get('#password').type(Cypress.env('CYPRESS_PASSWORD'));
     cy.get('.width-40').click();
 
     cy.url({ timeout: 10000 }).should('include', '/my_view_page.php');

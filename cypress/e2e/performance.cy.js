@@ -1,7 +1,7 @@
 describe('Mantis Test Automation - Total Time Measurement', () => {
   const baseUrl = 'https://mantis-prova.base2.com.br';
-  const username = 'Bruno_Souza';
-  const password = 'mantis2024';
+  const username = Cypress.env('CYPRESS_USERNAME');
+  const password = Cypress.env('CYPRESS_PASSWORD');
 
   it('should measure total test execution time', () => {
     // Registra o tempo de início do teste
