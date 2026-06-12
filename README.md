@@ -1,9 +1,6 @@
-
----
-
 # Mantis Test Automation
 
-Este repositório contém testes automatizados para o sistema Mantis, utilizando Cypress
+Este repositório contém testes automatizados para o sistema Mantis, utilizando Cypress.
 
 ## Estrutura do Projeto
 
@@ -54,7 +51,7 @@ Para executar os testes, siga as etapas abaixo:
    ```
 2. **Configure as variáveis de ambiente**:
 
-   Criado um arquivo `.env` na raiz do projeto com as variaveis de ambiente conforme as senhas enviadas por email
+   Crie um arquivo `.env` na raiz do projeto com as variáveis de ambiente conforme as senhas enviadas por email
 
  
 3. **Execute os testes**:
